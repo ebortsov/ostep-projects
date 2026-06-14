@@ -1,4 +1,4 @@
 .cache/
 build/
 tests-out/
-gi
+.vscode/
